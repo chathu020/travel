@@ -1,0 +1,6 @@
+= 1.0.3 =
+* Fixed: Minor design issue fixed
+* Added: Customizer settings
+
+= 1.0.4 =
+* Fixed: Yatra minicart issue fixed

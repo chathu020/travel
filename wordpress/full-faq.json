@@ -1,0 +1,48 @@
+{
+  "version": "3.14.0",
+  "title": "Ceylon Advisor Full FAQ Page",
+  "type": "section",
+  "content": [
+    {
+      "id": "full-faq-section",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FDF8F0",
+        "padding": {
+          "top": "60",
+          "bottom": "60",
+          "unit": "px"
+        }
+      },
+      "elements": [
+        {
+          "id": "full-faq-title",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Frequently Asked Questions (FAQs)",
+            "align": "center",
+            "title_color": "#1B3D2E",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_size": 36,
+            "title_padding": {
+              "bottom": "15"
+            }
+          }
+        },
+        {
+          "id": "full-faq-accordion",
+          "elType": "widget",
+          "widgetType": "accordion",
+          "settings": {
+            "accordion_items": [
+              {
+                "title": "What is the best time to visit Sri Lanka?",
+                "content": "Sri Lanka is a year-round destination, but the best time to visit depends on the region you plan to explore. The west and south coasts, as well as the hill country, are best visited from December to March. The east coast is ideal between April and September. Our tours are available throughout the year, and we can help you choose the best time based on your interests."
+              },
+              {
+                "title": "Do I need a visa to travel to Sri Lanka?",
+                "content": "Yes, most travelers require a visa to enter Sri Lanka. You can apply for an Electronic Travel Authorization (ETA) online, which allows for a short stay of up to 30 days. Ensure that your passport is valid for at least six months from your date of entry. Our team can assist you with visa information and application if needed."
+              },

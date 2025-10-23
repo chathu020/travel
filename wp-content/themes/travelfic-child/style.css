@@ -1,0 +1,136 @@
+/*
+ Theme Name: Travelfic Child
+ Theme URI: http://example.com/travelfic-child
+ Description: Child theme for Travelfic — fixes WooCommerce & Tourfic pages showing posts.
+ Author: Your Name
+ Template: travelfic
+ Version: 1.0
+*/
+
+/* Add custom CSS below if needed */
+
+.explore-packages .tft-popular-hotels-design__two.tft-customizer-typography {
+    background-size: cover;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.tft-popular-hotels-design__two .tft-destination-slider .tft-single-destination .tft-destination-content .tft-destination-top-info span.tft-destination-location {
+    display: none;
+}
+
+.single-tf_tours .tf-single-template__one .tf-tour-details-right .tf-booking-price {
+    display: none;
+}
+
+.tft-header-desktop.tft-main-header-wrapper {
+    background: linear-gradient(180deg,
+            #66ffb3 0%,
+            /* Lightest green/highlight */
+            #008040 30%,
+            /* Medium deep green */
+            #030c07 50%,
+            /* Darkest green/shadow */
+            #186a41 70%,
+            /* Medium deep green */
+            #0f3b26 100%
+            /* Lightest green/highlight */
+        );
+}
+
+.tft-site-navigation ul li a {
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bold;
+}
+
+span#tf-required {
+    color: red !important;
+}
+
+#tf-destinationautocomplete-list {
+    border: 1px solid var(--tf-border-lite);
+}
+
+/* FAQ Section Title */
+/* FAQ Accordion Questions */
+.faq-section .elementor-accordion .elementor-tab-title {
+    color: #1B3D2E;
+    font-weight: 600;
+    background-color: #FDF8F0;
+    border-radius: 8px;
+    padding: 18px 25px;
+    transition: all 0.3s ease;
+}
+
+.faq-section .elementor-accordion .elementor-tab-title:hover {
+    box-shadow: 0 0 15px #FFD700;
+    color: #FFD700;
+}
+
+/* Fade-in for section */
+.elementor-element.elementor-element-faq {
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Button hover */
+.faq-section .elementor-button:hover {
+    background-color: #1B3D2E;
+    color: #FFD700;
+    box-shadow: 0 0 10px #FFD700;
+}
+
+
+.faq-section h2 {
+    color: #0B3D2E;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    border-bottom: 3px solid #D4AF37;
+    padding-bottom: 10px;
+    margin-bottom: 40px;
+}
+
+/* Accordion Titles */
+.elementor-accordion .elementor-accordion-item .elementor-tab-title {
+    color: #0B3D2E;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    border-bottom: 1px solid #D4AF37;
+    padding: 15px 20px;
+    position: relative;
+}
+
+/* Accordion Icons */
+.elementor-accordion .elementor-accordion-item .elementor-tab-title .elementor-accordion-icon i {
+    color: #D4AF37;
+}
+
+/* Hover / Active Titles */
+.elementor-accordion .elementor-accordion-item:hover .elementor-tab-title,
+.elementor-accordion .elementor-accordion-item.elementor-active .elementor-tab-title {
+    background-color: #D4AF37;
+    color: #ffffff;
+}
+
+.elementor-accordion .elementor-accordion-item.elementor-active .elementor-tab-title .elementor-accordion-icon i {
+    color: #ffffff;
+}
+
+/* Accordion Content */
+.elementor-accordion .elementor-tab-content {
+    color: #333333;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    background-color: #FDF8F0;
+    border-left: 3px solid #D4AF37;
+    padding: 20px 25px;
+    margin-bottom: 10px;
+}

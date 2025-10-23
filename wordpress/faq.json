@@ -1,0 +1,94 @@
+{
+  "version": "3.14.0",
+  "title": "Ceylon Advisor FAQ Section – Gold & Green",
+  "type": "section",
+  "content": [
+    {
+      "id": "faq-section",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FDF8F0",
+        "padding": {
+          "top": "60",
+          "bottom": "60",
+          "unit": "px"
+        }
+      },
+      "elements": [
+        {
+          "id": "faq-title",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Frequently Asked Questions (FAQs)",
+            "align": "center",
+            "title_color": "#1B3D2E",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_size": 36,
+            "title_padding": {
+              "bottom": "15"
+            }
+          }
+        },
+        {
+          "id": "faq-accordion",
+          "elType": "widget",
+          "widgetType": "accordion",
+          "settings": {
+            "accordion_items": [
+              {
+                "title": "What is the best time to visit Sri Lanka?",
+                "content": "Check our full FAQ page for complete details. Click 'View Full FAQ'."
+              },
+              {
+                "title": "Do I need a visa to travel to Sri Lanka?",
+                "content": "Check our full FAQ page for complete details. Click 'View Full FAQ'."
+              },
+              {
+                "title": "What should I pack for my trip to Sri Lanka?",
+                "content": "Check our full FAQ page for complete details. Click 'View Full FAQ'."
+              },
+              {
+                "title": "Are your tours suitable for families with children?",
+                "content": "Check our full FAQ page for complete details. Click 'View Full FAQ'."
+              },
+              {
+                "title": "How can I customize my tour with Ceylon Advisor?",
+                "content": "Check our full FAQ page for complete details. Click 'View Full FAQ'."
+              }
+            ],
+            "icon": "fas fa-plus",
+            "active_icon": "fas fa-minus"
+          }
+        },
+        {
+          "id": "faq-button",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "View Full FAQ",
+            "link": {
+              "url": "/faq"
+            },
+            "size": "md",
+            "align": "center",
+            "color": "custom",
+            "background_color": "#FFD700",
+            "hover_background_color": "#1B3D2E",
+            "text_color": "#1B3D2E",
+            "hover_text_color": "#FFD700",
+            "border_radius": 10,
+            "padding": {
+              "top": "15",
+              "bottom": "15",
+              "left": "30",
+              "right": "30"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
